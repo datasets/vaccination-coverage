@@ -1,0 +1,120 @@
+{
+  "retrieved": "2026-12-19",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "raw/WHS8_110.json",
+      "url": "https://ghoapi.azureedge.net/api/WHS8_110",
+      "bytes": 2949928,
+      "sha256": "f535493473e0a475a04994f0409358e7b2fb4a8a89704d8673066a26c8765782"
+    },
+    {
+      "name": "raw/MCV2.json",
+      "url": "https://ghoapi.azureedge.net/api/MCV2",
+      "bytes": 2924626,
+      "sha256": "9b5e2464a46909481d978ca1a8fffceedff4b46bd5fce4101c5031b898b84bc7"
+    },
+    {
+      "name": "raw/VACCINECOVERAGE_DTP1.json",
+      "url": "https://ghoapi.azureedge.net/api/VACCINECOVERAGE_DTP1",
+      "bytes": 3013787,
+      "sha256": "0fb05e2aff2fa27392c8c48c849ac71416f576d493597e9ece7d39cd7f2c3cb7"
+    },
+    {
+      "name": "raw/WHS4_100.json",
+      "url": "https://ghoapi.azureedge.net/api/WHS4_100",
+      "bytes": 2949912,
+      "sha256": "f8162397026be05220d8d191530edbaed0d4ad956936fd849bb9bb3337efa7eb"
+    },
+    {
+      "name": "raw/WHS4_543.json",
+      "url": "https://ghoapi.azureedge.net/api/WHS4_543",
+      "bytes": 2435008,
+      "sha256": "d12c95eac0cd9ab595b99b65373700ac95ded53e9d07d9022f261bfe26e4e88c"
+    },
+    {
+      "name": "raw/WHS4_117.json",
+      "url": "https://ghoapi.azureedge.net/api/WHS4_117",
+      "bytes": 2948704,
+      "sha256": "19c19f838b2a4cd5ac927cdf32a6457043b6fb57db71aaee7dbc3ef2dd04fd42"
+    },
+    {
+      "name": "raw/WHS4_129.json",
+      "url": "https://ghoapi.azureedge.net/api/WHS4_129",
+      "bytes": 2947791,
+      "sha256": "a9b13bdfe95c6aa01222f3401c3c8bf456a7a7641f1df89466e44365963297ec"
+    },
+    {
+      "name": "raw/VACCINECOVERAGE_IPV1.json",
+      "url": "https://ghoapi.azureedge.net/api/VACCINECOVERAGE_IPV1",
+      "bytes": 1279348,
+      "sha256": "2f82735be5b15c34327595f6549484258860c80dd468b87b2052f402ca274038"
+    },
+    {
+      "name": "raw/WHS4_544.json",
+      "url": "https://ghoapi.azureedge.net/api/WHS4_544",
+      "bytes": 568802,
+      "sha256": "2b5c8eb8ab1b6205db3c73ef06fb4b98063ad8dad00b1313c12c48c6519a1bd9"
+    },
+    {
+      "name": "raw/PCV3.json",
+      "url": "https://ghoapi.azureedge.net/api/PCV3",
+      "bytes": 2029565,
+      "sha256": "0c7767da35e1e7fa542cd9d7bd1047bd9a5f35906e6ecdb321912e0f42e1da6d"
+    },
+    {
+      "name": "raw/ROTAC.json",
+      "url": "https://ghoapi.azureedge.net/api/ROTAC",
+      "bytes": 2256577,
+      "sha256": "6d5380bd9adc95a1decd76597fb459197288c4b05d7c607b53e949cc9ff2154b"
+    },
+    {
+      "name": "raw/SDGHPVRECEIVED.json",
+      "url": "https://ghoapi.azureedge.net/api/SDGHPVRECEIVED",
+      "bytes": 1534718,
+      "sha256": "8497fbfc6bbfd22e620f493a141a6166dc556c9bdacc40895d762223e779cdb4"
+    },
+    {
+      "name": "raw/VACCINECOVERAGE_YFV.json",
+      "url": "https://ghoapi.azureedge.net/api/VACCINECOVERAGE_YFV",
+      "bytes": 730758,
+      "sha256": "5303e5b2362e7fcfe38cbc82fef33ffb26fbaff54657fef969cbaf6b5d541c6a"
+    },
+    {
+      "name": "raw/VACCINECOVERAGE_MENA_C.json",
+      "url": "https://ghoapi.azureedge.net/api/VACCINECOVERAGE_MENA_C",
+      "bytes": 174485,
+      "sha256": "61663be07ef8d7e76544fb404b5787c403d8b89d2540639e745b66418a58913e"
+    },
+    {
+      "name": "raw/dim-COUNTRY.json",
+      "url": "https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues",
+      "bytes": 31019,
+      "sha256": "4e4d44b5f86eaaf3d244b2c0338c78fee3c932437c43575f56a20f54ac13b072"
+    },
+    {
+      "name": "raw/dim-REGION.json",
+      "url": "https://ghoapi.azureedge.net/api/DIMENSION/REGION/DimensionValues",
+      "bytes": 6383,
+      "sha256": "22083d817c9cf195c507ba9b1f4ccb6e2af3afcecc6ec263b263d1ca9f2ef652"
+    },
+    {
+      "name": "raw/dim-WORLDBANKINCOMEGROUP.json",
+      "url": "https://ghoapi.azureedge.net/api/DIMENSION/WORLDBANKINCOMEGROUP/DimensionValues",
+      "bytes": 1200,
+      "sha256": "da2679d56a79ad14dfb6adeb5bce33e8ccce49358d3410fc44f0d1ec7e436201"
+    },
+    {
+      "name": "raw/dim-GLOBAL.json",
+      "url": "https://ghoapi.azureedge.net/api/DIMENSION/GLOBAL/DimensionValues",
+      "bytes": 225,
+      "sha256": "469433b0b1d4b6498aabef0e8c527230046389cf503c920e96800fe1490132d3"
+    },
+    {
+      "name": "who-data-terms.html",
+      "url": "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions",
+      "bytes": 195335,
+      "sha256": "c9f6cba8e9f053aea350138e4944391255756c90d7693b77fa9018247fc8ede5"
+    }
+  ]
+}

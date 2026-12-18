@@ -1,0 +1,213 @@
+{
+  "name": "vaccination-coverage",
+  "title": "Childhood vaccination coverage by country",
+  "description": "The share of children vaccinated against measles, diphtheria and 11 other diseases in 195 countries, every year since 2000. Worldwide, 84% of babies got a first measles dose in 2025, the same as in 2010.",
+  "keywords": [
+    "vaccination coverage by country",
+    "measles vaccination rate",
+    "childhood immunization",
+    "dtp3 coverage",
+    "wuenic",
+    "hpv vaccination coverage"
+  ],
+  "licenses": [
+    {
+      "name": "WHO Datasets Terms",
+      "title": "WHO Datasets Terms and Conditions: royalty-free right to use, reproduce, extract, copy, distribute and display the data for public health purposes, with attribution to WHO and the countries providing the data; only minimal alteration; no commercial promotion; no implied WHO endorsement.",
+      "path": "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions"
+    }
+  ],
+  "sources": [
+    {
+      "title": "WHO and UNICEF estimates of national immunization coverage (WUENIC), via the WHO Global Health Observatory OData API",
+      "path": "https://ghoapi.azureedge.net/api/WHS8_110"
+    },
+    {
+      "title": "WHO Global Health Observatory: immunization coverage indicators",
+      "path": "https://www.who.int/data/gho/data/themes/immunization"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 430,
+    "gate": {
+      "minRows": 50000,
+      "key": [
+        "vaccine",
+        "area_type",
+        "area_code",
+        "year"
+      ],
+      "dateField": "year"
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/vaccination-coverage.csv",
+      "name": "coverage",
+      "title": "Immunization coverage by vaccine, area and year (percent)",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "vaccine",
+          "area_type",
+          "area_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "vaccine",
+            "type": "string",
+            "description": "Vaccine and dose: DTP1/DTP3 diphtheria, tetanus and pertussis first/third dose; MCV1/MCV2 measles first/second dose; BCG tuberculosis; HepB3 hepatitis B third dose; Hib3 Haemophilus influenzae type b third dose; IPV1/IPVC inactivated polio first/completed doses; PCV3 pneumococcal final dose; RotaC rotavirus completed doses; HPV human papillomavirus (girls 9-14); YFV yellow fever; MenA meningococcal A.",
+            "constraints": {
+              "enum": [
+                "DTP1",
+                "DTP3",
+                "MCV1",
+                "MCV2",
+                "BCG",
+                "HepB3",
+                "Hib3",
+                "IPV1",
+                "IPVC",
+                "PCV3",
+                "RotaC",
+                "HPV",
+                "YFV",
+                "MenA"
+              ]
+            }
+          },
+          {
+            "name": "area_type",
+            "type": "string",
+            "description": "country, WHO region, income group (World Bank) or world.",
+            "constraints": {
+              "enum": [
+                "country",
+                "WHO region",
+                "income group",
+                "world"
+              ]
+            }
+          },
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code for countries; WHO codes for regions (AFR, AMR, EMR, EUR, SEAR, WPR), income groups (WB_HI, WB_UMI, WB_LMI, WB_LI) and GLOBAL."
+          },
+          {
+            "name": "area_name",
+            "type": "string",
+            "description": "Country or area name as given by WHO."
+          },
+          {
+            "name": "who_region",
+            "type": "string",
+            "description": "WHO region the country belongs to (empty for aggregates)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the estimate."
+          },
+          {
+            "name": "coverage_pct",
+            "type": "number",
+            "description": "Estimated share of the target population (usually children under one; for MCV2, PCV3, IPVC and HPV the locally recommended age) who received the vaccine, percent. Empty where WHO publishes the record without a value.",
+            "unit": "percent"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "global-measles",
+      "title": "84% of the world's babies got a first measles dose in 2025, the same as in 2010",
+      "description": "Global coverage of the first and second doses of measles-containing vaccine, percent, 2000-2025. First-dose coverage rose from 71% to 84% by 2010 and has stayed between 81% and 86% since; second-dose coverage kept rising, from 41% in 2010 to 77%.",
+      "resources": [
+        "coverage"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": "datum.area_code === 'GLOBAL' && (datum.vaccine === 'MCV1' || datum.vaccine === 'MCV2')"
+          },
+          {
+            "calculate": "toNumber(datum.coverage_pct)",
+            "as": "pct"
+          },
+          {
+            "calculate": "datum.vaccine === 'MCV1' ? 'First dose' : 'Second dose'",
+            "as": "Measles vaccine"
+          },
+          {
+            "calculate": "datetime(toNumber(datum.year), 6, 1)",
+            "as": "date"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2,
+          "point": {
+            "size": 14
+          }
+        },
+        "encoding": {
+          "x": {
+            "field": "date",
+            "type": "temporal",
+            "title": null,
+            "axis": {
+              "format": "%Y"
+            }
+          },
+          "y": {
+            "field": "pct",
+            "type": "quantitative",
+            "title": "Children vaccinated (%)",
+            "scale": {
+              "domain": [
+                0,
+                100
+              ]
+            }
+          },
+          "color": {
+            "field": "Measles vaccine",
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "range": [
+                "#111827",
+                "#8b929d"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "year",
+              "title": "Year"
+            },
+            {
+              "field": "Measles vaccine"
+            },
+            {
+              "field": "pct",
+              "title": "%"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
