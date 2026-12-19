@@ -1,4 +1,4 @@
-The share of children vaccinated against measles, diphtheria and 11 other diseases in 195 countries, every year since 2000. Worldwide, 84% of babies got a first measles dose in 2025, the same as in 2010. From the WHO and UNICEF estimates of national immunization coverage (WUENIC).
+Worldwide, 84% of babies got a first measles dose in 2025, the same as in 2010. The share of children vaccinated against measles, diphtheria and 11 other diseases in 195 countries, every year since 2000. From the WHO and UNICEF estimates of national immunization coverage (WUENIC).
 
 Updated annually: WHO and UNICEF publish a new round each July, and the data are checked monthly (see Upkeep).
 
