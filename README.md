@@ -1,4 +1,4 @@
-Worldwide, 84% of babies got a first measles dose in 2025, the same as in 2010. The share of children vaccinated against measles, diphtheria and 11 other diseases in 195 countries, every year since 2000. From the WHO and UNICEF estimates of national immunization coverage (WUENIC).
+Worldwide, 84% of babies got a first measles dose in 2025, the same as in 2010. The share of children vaccinated against measles, diphtheria and 11 other diseases in 195 countries, every year since 2000 for the long-standing vaccines and from later years for newer ones. From the WHO and UNICEF estimates of national immunization coverage (WUENIC).
 
 Updated annually: WHO and UNICEF publish a new round each July, and the data are checked monthly (see Upkeep).
 
@@ -17,7 +17,7 @@ One row per vaccine, area and year, 2000-2025 (51,922 rows): `vaccine` (short na
 
 Vaccines: DTP1 and DTP3 (diphtheria, tetanus and pertussis, first and third doses), MCV1 and MCV2 (measles, first and second doses), BCG (tuberculosis), HepB3 (hepatitis B), Hib3 (Haemophilus influenzae type b), IPV1 and IPVC (inactivated polio, first and completed doses), PCV3 (pneumococcal), RotaC (rotavirus), HPV (human papillomavirus, girls aged 9-14), YFV (yellow fever, in countries at risk) and MenA (meningococcal A, in the African meningitis belt).
 
-Not every vaccine is used everywhere: BCG covers 164 countries, HPV 162, yellow fever 46 (countries at risk) and meningitis A 26 (the African meningitis belt).
+Six series start later than 2000: RotaC in 2006, PCV3 in 2008, HPV in 2010, IPV1 in 2015, MenA in 2016 and IPVC in 2021. Not every vaccine is used everywhere: BCG covers 164 countries, HPV 162, yellow fever 46 (countries at risk) and meningitis A 26 (the African meningitis belt).
 
 Every record WHO publishes is included, with values unchanged; 1,257 records that WHO publishes without a value have an empty cell. Coverage is the share of the target group, usually children under one year old, and for some vaccines the age the country recommends.
 
